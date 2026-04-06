@@ -1,0 +1,13 @@
+{
+  "original": {
+    "vertices": 13169,
+    "faces": 25000
+  },
+  "optimized": {
+    "vertices": 1630,
+    "faces": 2500
+  },
+  "reduction": 90.0,
+  "texture": "2048\u00d72048",
+  "time_sec": 61.0
+}
